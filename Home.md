@@ -8,3 +8,4 @@ The board is currently lacking documentation! Please feel free to contribute!
 
 * [Board Bringup and Testing](board-bringup)
 * [RF Front End](rf-characteristics)
+* [Hardware Revisions](hardware-revisions)
